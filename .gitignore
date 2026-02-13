@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Data
+data/*.json
+data/tmp/*
+data/.locks/*
+app/data/*.json
+app/data/tmp/*
+app/data/.locks/*
+data/token.json
+data/config.toml
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project specific
+config.local.toml
+
+# Cache and temporary files
+*.cache
+*.tmp
+.cache/
+tmp/
+
+# OS specific
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Media files (generated videos/images)
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+!app/static/**/*.jpg
+!app/static/**/*.png
+!app/static/**/*.gif
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# UV lock file (optional, some prefer to commit it)
+# uv.lock

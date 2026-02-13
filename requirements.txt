@@ -1,0 +1,41 @@
+# Grok2API Dependencies
+# Generated from pyproject.toml
+
+# Core Framework
+fastapi>=0.119.0
+uvicorn>=0.37.0
+pydantic-settings>=2.12.0
+
+# HTTP Clients
+curl-cffi>=0.13.0
+httpx>=0.28.1
+aiohttp>=3.13.3
+aiohttp-socks>=0.11.0
+
+# Async I/O
+aiofiles>=25.1.0
+websockets>=16.0
+
+# Database Drivers
+aiomysql>=0.2.0
+asyncpg>=0.31.0
+redis>=6.4.0
+sqlalchemy>=2.0.46
+greenlet>=3.3.1
+
+# Data Processing
+orjson>=3.11.4
+pyyaml>=6.0.3
+tomli>=2.4.0
+
+# Utilities
+python-dotenv>=1.0.0
+python-multipart>=0.0.21
+itsdangerous>=2.2.0
+loguru>=0.7.3
+
+# Media Processing
+livekit>=1.0.25
+
+# Development (optional)
+# ruff>=0.15.0
